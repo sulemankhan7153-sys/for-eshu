@@ -1,0 +1,641 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Eshu ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffe0ec, #f8c5dc, #fce4ec);
+    color: #8d315b;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 35px 18px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.page.active {
+    display: flex;
+}
+
+.card {
+    width: 92%;
+    max-width: 550px;
+    margin: auto;
+    padding: 35px 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,.65);
+    box-shadow: 0 10px 35px rgba(180,70,120,.15);
+    backdrop-filter: blur(10px);
+    animation: appear .7s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    font-size: 30px;
+    color: #c0447b;
+}
+
+h2 {
+    color: #c0447b;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #87415f;
+}
+
+button {
+    border: none;
+    padding: 13px 25px;
+    margin: 12px 5px;
+    border-radius: 30px;
+    background: #e978a7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(190,70,120,.2);
+    transition: .3s;
+}
+
+button:hover {
+    background: #ce5489;
+    transform: scale(1.05);
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.back-btn {
+    background: #b77b9c;
+}
+
+.music-btn {
+    background: #b86d9b;
+}
+
+.letter {
+    display: none;
+    width: 100%;
+    margin-top: 25px;
+    padding: 25px 18px;
+    background: #fff8fa;
+    border: 2px solid #f3c2d5;
+    border-radius: 18px;
+    text-align: left;
+    animation: appear 1s ease;
+}
+
+.letter.show {
+    display: block;
+}
+
+.letter h2,
+.letter h3 {
+    text-align: center;
+}
+
+.love {
+    color: #e34e91;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.envelope {
+    width: 180px;
+    height: 120px;
+    background: #e99ab9;
+    margin: 35px auto 15px;
+    position: relative;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(150,50,90,.2);
+}
+
+.flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 90px solid transparent;
+    border-right: 90px solid transparent;
+    border-top: 75px solid #d8759d;
+    transform-origin: top;
+    transition: transform .7s;
+    z-index: 2;
+}
+
+.envelope.open .flap {
+    transform: rotateX(180deg);
+}
+
+.heart-seal {
+    font-size: 35px;
+    z-index: 1;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ef83ac;
+    pointer-events: none;
+    animation: floatUp linear forwards;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.teddy {
+    font-size: 100px;
+    margin: 20px;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-12px); }
+}
+
+#heartButton {
+    font-size: 65px;
+    background: none;
+    border: none;
+    box-shadow: none;
+    cursor: pointer;
+    transition: transform .2s;
+}
+
+#heartButton:active {
+    transform: scale(1.3);
+}
+
+.meter {
+    width: 85%;
+    max-width: 300px;
+    height: 22px;
+    background: #f5cbd8;
+    border-radius: 20px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: #ff4f91;
+    border-radius: 20px;
+    transition: width .3s;
+}
+
+#finalMessage {
+    color: #df4388;
+    font-size: 23px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="card page active" id="page1">
+
+    <h1>For Eshu 🥺❤️</h1>
+
+    <p>
+        I know I made a mistake...
+        But I'm ready to make it right.
+    </p>
+
+    <div class="nav-buttons">
+        <button onclick="nextPage(2)">Next 💗</button>
+    </div>
+
+</div>
+
+
+<!-- PAGE 2 -->
+<div class="card page" id="page2">
+
+    <h1>I'm Sorry, Eshu 🥺❤️</h1>
+
+    <p>
+        I never wanted to hurt you.
+        If my actions made you feel bad,
+        I'm truly sorry.
+    </p>
+
+    <p>
+        You deserve kindness, honesty and respect.
+        Your friendship means a lot to me.
+    </p>
+
+    <div class="nav-buttons">
+        <button class="back-btn" onclick="nextPage(1)">⬅ Back</button>
+        <button onclick="nextPage(3)">Next 💗</button>
+    </div>
+
+</div>
+
+
+<!-- PAGE 3 -->
+<div class="card page" id="page3">
+
+    <h1>Things I Want You to Know 💕</h1>
+
+    <p>
+        You are someone special, and I never want
+        you to doubt that you deserve to be treated
+        with kindness.
+    </p>
+
+    <p>
+        Some feelings are difficult to put into words,
+        but this little website is my way of expressing them. 🌷
+    </p>
+
+    <div class="nav-buttons">
+        <button class="back-btn" onclick="nextPage(2)">⬅ Back</button>
+        <button onclick="nextPage(4)">Next 🌸</button>
+    </div>
+
+</div>
+
+
+<!-- PAGE 4 -->
+<div class="card page" id="page4">
+
+    <h1>A Little Promise 💗</h1>
+
+    <p>
+        I may not have perfect words,
+        but I can always be honest about my feelings.
+    </p>
+
+    <p>
+        I hope we can keep the good memories
+        and treat each other with care and respect. 🥺
+    </p>
+
+    <div class="nav-buttons">
+        <button class="back-btn" onclick="nextPage(3)">⬅ Back</button>
+        <button onclick="showFinal()">Open Final Surprise 🎁</button>
+    </div>
+
+</div>
+
+
+<!-- PAGE 5: LETTER -->
+<div class="card page" id="page5">
+
+    <h1>One Last Surprise 💌</h1>
+
+    <p>A special letter is waiting for you. 🌷</p>
+
+    <button class="music-btn" onclick="toggleMusic()" id="musicButton">
+        🎵 Music ON
+    </button>
+
+    <div class="envelope" id="envelope" onclick="openLetter()">
+        <div class="flap"></div>
+        <span class="heart-seal">❤️</span>
+    </div>
+
+    <p>Tap the envelope to open it 💗</p>
+
+    <div class="letter" id="letter">
+
+        <h2>Dear Eshu 🌷</h2>
+
+        <p>
+            I know I made a mistake, and I'm truly sorry for it.
+        </p>
+
+        <p>
+            You deserve honesty, kindness and respect.
+        </p>
+
+        <p>
+            I cannot change what happened, but I can learn
+            from it and try to do better.
+        </p>
+
+        <p>
+            And if you think I'll change someday, I'm sorry,
+            but that's not going to happen. Even if you meet
+            me years from now, you'll still find me the same
+            person I am today. Some things about me will
+            never change. ❤️
+        </p>
+
+        <p>
+            You are not alone. I am always here for you,
+            and I will always be by your side, no matter
+            what happens.
+        </p>
+
+        <p>
+            I promise that my behavior towards you will
+            always remain kind, caring and respectful.
+            I never want you to feel that you are alone.
+        </p>
+
+        <p>
+            You are my first best friend, and I never want
+            to lose you. You hold a special place in my life
+            that nobody else can replace.
+        </p>
+
+        <p>
+            Thank you for choosing me as your best friend.
+            Thank you for being a part of my life and for
+            giving me such a beautiful friendship.
+        </p>
+
+        <p>
+            I hope we stay friends for years and years.
+            No matter how much time passes, I will always
+            value you and our friendship.
+        </p>
+
+        <p>
+            You are special to me, Eshu.
+            Always remember that. ❤️🥺
+        </p>
+
+        <p>
+            I hope this little surprise brings a smile
+            to your face. 🌸
+        </p>
+
+        <h3>With a sincere apology 💌</h3>
+
+        <h2 class="love">
+            I Love You Sooooo Much, Eshu! ❤️🥺
+        </h2>
+
+    </div>
+
+    <div class="nav-buttons">
+        <button class="back-btn" onclick="nextPage(4)">⬅ Back</button>
+        <button onclick="nextPage(6)">One More Surprise 💗</button>
+    </div>
+
+</div>
+
+
+<!-- PAGE 6: TEDDY BEAR -->
+<div class="card page" id="page6">
+
+    <h1>One Last Little Thing 🥺</h1>
+
+    <div class="teddy">🧸</div>
+
+    <h2>Will You Forgive Me, Eshu? ❤️</h2>
+
+    <p>
+        Tap the heart to fill my forgiveness meter!
+    </p>
+
+    <button id="heartButton" onclick="increaseForgiveness()">
+        ❤️
+    </button>
+
+    <h3 id="percentage">0% Forgiven</h3>
+
+    <div class="meter">
+        <div id="progress"></div>
+    </div>
+
+    <h2 id="finalMessage"></h2>
+
+    <div class="nav-buttons">
+        <button class="back-btn" onclick="nextPage(5)">⬅ Back</button>
+    </div>
+
+</div>
+
+
+<script>
+
+let audioContext = null;
+let musicTimer = null;
+let musicPlaying = false;
+
+function setupAudio() {
+    if (!audioContext) {
+        audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    }
+
+    if (audioContext.state === "suspended") {
+        audioContext.resume();
+    }
+}
+
+function clickSound() {
+    setupAudio();
+
+    const osc = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    osc.type = "sine";
+    osc.frequency.value = 660;
+
+    gain.gain.setValueAtTime(.12, audioContext.currentTime);
+    gain.gain.exponentialRampToValueAtTime(
+        .001,
+        audioContext.currentTime + .25
+    );
+
+    osc.connect(gain);
+    gain.connect(audioContext.destination);
+
+    osc.start();
+    osc.stop(audioContext.currentTime + .25);
+}
+
+function playNote(freq) {
+    const osc = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    osc.type = "sine";
+    osc.frequency.value = freq;
+
+    gain.gain.setValueAtTime(.001, audioContext.currentTime);
+    gain.gain.linearRampToValueAtTime(.045, audioContext.currentTime + .1);
+    gain.gain.exponentialRampToValueAtTime(
+        .001,
+        audioContext.currentTime + 1.2
+    );
+
+    osc.connect(gain);
+    gain.connect(audioContext.destination);
+
+    osc.start();
+    osc.stop(audioContext.currentTime + 1.2);
+}
+
+function startMusic() {
+    setupAudio();
+
+    if (musicPlaying) return;
+
+    musicPlaying = true;
+
+    const melody = [
+        523.25, 659.25, 783.99, 659.25,
+        587.33, 698.46, 880, 698.46
+    ];
+
+    let i = 0;
+
+    musicTimer = setInterval(() => {
+        if (!musicPlaying) return;
+
+        playNote(melody[i]);
+        i = (i + 1) % melody.length;
+
+    }, 650);
+}
+
+function stopMusic() {
+    musicPlaying = false;
+    clearInterval(musicTimer);
+}
+
+function toggleMusic() {
+    clickSound();
+
+    if (musicPlaying) {
+        stopMusic();
+        document.getElementById("musicButton").innerText = "🎵 Music OFF";
+    } else {
+        startMusic();
+        document.getElementById("musicButton").innerText = "🎵 Music ON";
+    }
+}
+
+function nextPage(number) {
+    clickSound();
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById("page" + number).classList.add("active");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+function showFinal() {
+    nextPage(5);
+    startMusic();
+}
+
+function openLetter() {
+    const envelope = document.getElementById("envelope");
+    const letter = document.getElementById("letter");
+
+    if (letter.classList.contains("show")) return;
+
+    clickSound();
+    envelope.classList.add("open");
+
+    setTimeout(() => {
+        letter.classList.add("show");
+
+        letter.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+
+    }, 700);
+}
+
+let forgiveness = 0;
+
+function increaseForgiveness() {
+    clickSound();
+
+    if (forgiveness >= 100) return;
+
+    forgiveness = Math.min(forgiveness + 10, 100);
+
+    document.getElementById("progress").style.width =
+        forgiveness + "%";
+
+    document.getElementById("percentage").innerText =
+        forgiveness + "% Forgiven";
+
+    if (forgiveness === 100) {
+        document.getElementById("finalMessage").innerText =
+            "Yayyy! Thank You Eshu! 🥺❤️";
+
+        document.getElementById("heartButton").innerText = "💖";
+    }
+}
+
+function createHeart() {
+    let heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = Math.random() > .5 ? "♥" : "♡";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 9000);
+}
+
+setInterval(createHeart, 400);
+
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
